@@ -1,4 +1,4 @@
-> Welcome to my Address Book Application ! ! !
+> Welcome to my Address Book Application Wiki ! ! !
 
 The project is an Address Book Application that allows users to manage personal contact information through addresses entries. Users can:
 - Perform essential operations such as adding, deleting, searching, and displaying address entries.
