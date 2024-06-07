@@ -2,7 +2,7 @@ The project is an Address Book Application that allows users to manage personal 
 - Perform essential operations such as adding, deleting, searching, and displaying address entries.
 - Interact with the address book through various menu options in the CLI.
 
-This Java application reads and writes contact information, including name, address, email, and phone number. The primary goal of this project is to offer a tool tha manages contacts info demonstrating key programming concepts such as object-oriented design, file handling, user input validation, and data structure management in Java.
+This Java application reads and writes contact information, including name, address, email, and phone number. The primary goal of this project is to offer a tool that manages contacts info demonstrating key programming concepts such as object-oriented design, file handling, user input validation, and data structure management in Java.
 ## System state
 System works as expected, providing key functionalities for managing address entries. However, I'm aware that there's space from improvement by implementing more advanced data structures or more efficient search and sorting algorithms that I didn't include because I still need to learn more about it.
 #### Working:
