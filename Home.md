@@ -48,11 +48,13 @@ System works as expected, providing key functionalities for managing address ent
 # [JavaDoc URL](https://zuzzet514.github.io/Hernandez_LibretaDirecciones/)
 
 # UML Class Diagram
-![there are a few changes in some vairables name in the code and in the diagram](Diagrama_clases.png)
+![](https://github.com/zuzzet514/Hernandez_LibretaDirecciones/blob/main/Diagrama_clases.png)
+![](Diagrama_clases.jpg)
 
 # System screenshots
 ## Evidence 1: Reading entries from file then show them.
 ### 1
+
 ![](evidences/1.png)
 ### 2
 ![](evidences/2.png)
